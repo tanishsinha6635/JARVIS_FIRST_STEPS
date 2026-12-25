@@ -1,0 +1,4 @@
+com.jarvis.firststeps.test.app-androidTest-0 D:\app\JARVIS_FIRST_STEPS\app\build\generated\res\resValues\androidTest\debug
+com.jarvis.firststeps.test.app-mergeDebugAndroidTestResources-1 D:\app\JARVIS_FIRST_STEPS\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.jarvis.firststeps.test.app-mergeDebugAndroidTestResources-2 D:\app\JARVIS_FIRST_STEPS\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.jarvis.firststeps.test.app-debugAndroidTest-3 D:\app\JARVIS_FIRST_STEPS\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

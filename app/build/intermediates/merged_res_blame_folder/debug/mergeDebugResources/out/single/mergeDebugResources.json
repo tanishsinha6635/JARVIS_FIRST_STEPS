@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/drawable-nodpi_jarvis_logo.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/drawable-nodpi/jarvis_logo.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/xml_focus_accessibility_service.xml.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/xml/focus_accessibility_service.xml"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/drawable-nodpi_jarvis_icon_foreground.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/drawable-nodpi/jarvis_icon_foreground.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/drawable_ic_jarvis_notification.xml.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/drawable/ic_jarvis_notification.xml"
+    },
+    {
+        "merged": "com.jarvis.firststeps.app-debug-48:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.jarvis.firststeps.app-main-50:/mipmap-xxhdpi/ic_launcher.png"
+    }
+]

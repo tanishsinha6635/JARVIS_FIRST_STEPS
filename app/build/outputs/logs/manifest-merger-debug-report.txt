@@ -1,0 +1,400 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:1:1-52:12
+INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:1:1-52:12
+INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:1:1-52:12
+INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:1:1-52:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\db5aef2a71de2929da029031392c651f\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\dc68e7a512dbc723a0fb019f9b58e156\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\69bdc910b269091eeb6c4e066b30bf9a\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\b9708ec75ed71f897aaf19719384a581\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\d7825c08661d56aa36bf8ac80e996885\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c72d2ab8569f6ecc04922372977735b5\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1ce693344849eff0d2d4562c750f1f1f\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\eba6d977b9e034a9410f9098949e8ea8\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\2bc29bd48337dd4574dd63b2cbec2515\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\d6253f6467b8227db32b3d2cefcc83fd\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\7fb9dc72c78754a6703990752faa1828\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\15be61e2a43d818c99158d6e188890c0\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\9e35f2f317fb4b8a22cf992795f99a45\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\81ac12d10ff323b0935b57cf41d3922f\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4dceb55efc5227252b385889d5e07498\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\7cc82e16bfc072d544bb5f13c4fa108c\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\9ee69d13f824c8145f751c877780ded1\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\0b303aaf4ceef84946c2c40ab5f06865\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.10.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4ba3577d34b5d9f0ff86e96f2e8e7cc9\transformed\activity-1.10.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\e03fc51e03146da2a5fa3b183a1ccfe8\transformed\activity-ktx-1.10.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\ef6931cdd13e72eea1508e57c1c1256d\transformed\activity-compose-1.10.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c6425231d05ee576e1e0bbb5c87e5aae\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\d9585b3afaa9ed371272a67ca6fe7ec4\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\51024fbcbadb354e4650fecea007ec25\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\fdb25291ce38f657b471dcb03dc81bb6\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\0e0ed684d0dea8a2a96441c8bdc5202a\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\5b17579c61d7419a98100321c89d5cdd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\6eabb36e0b0f0000309b1a2e7a77e693\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\ebf8920b863ca5466cdc7a30acb6ae22\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\36f68887d62852e731c4e679666e1a53\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\ab10348a1439de7dc72bd1f58781ffc4\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\f9ec4e4b6c9063f0f20ffb93223a148a\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8aa3862af985357d98b27907d3edbf02\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\2ec76704d56ae3ae236075acdb34028c\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8eb97622d2efbacd8802ffda82a7b9a2\transformed\core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\30b346f20545a876e773b55652151612\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\0f21d64cc257b84eefe28c21c56bead4\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c7a3f7b92cdbf5d507499d984fbf363a\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c0d64a0272b48230a00e5ba54f9a262a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\a6a5114e6e8d92d8f2a801f65f6173fc\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8e1d7977e65690b30a7ccfe77b951b04\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\bc5bfd6c8c09ee82774ac3672488d94d\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\077006606373d03a251373ed92708b71\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\3b649f54ab6e31a0bd7e70608d69e356\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:1:11-69
+queries
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:2:5-7:15
+intent#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:3:9-6:18
+action#android.intent.action.MAIN
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:4:13-65
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:4:21-62
+category#android.intent.category.LAUNCHER
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:5:13-73
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:5:23-70
+uses-permission#android.permission.INTERNET
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:8:5-67
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:8:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:9:22-76
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:10:5-71
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:10:22-68
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:11:5-77
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:11:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:12:5-88
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:12:22-85
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:13:5-77
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:13:22-74
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:14:5-79
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:14:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:15:5-81
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:15:22-78
+application
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:16:5-51:19
+INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:16:5-51:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4dceb55efc5227252b385889d5e07498\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4dceb55efc5227252b385889d5e07498\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\5b17579c61d7419a98100321c89d5cdd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\5b17579c61d7419a98100321c89d5cdd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c0d64a0272b48230a00e5ba54f9a262a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c0d64a0272b48230a00e5ba54f9a262a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8e1d7977e65690b30a7ccfe77b951b04\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8e1d7977e65690b30a7ccfe77b951b04\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:21:9-35
+	android:label
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:18:9-43
+	android:roundIcon
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:20:9-54
+	android:icon
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:19:9-43
+	android:allowBackup
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:17:9-36
+	android:theme
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:22:9-72
+activity#com.jarvis.firststeps.MainActivity
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:23:9-28:20
+	android:screenOrientation
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:23:72-108
+	android:exported
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:23:48-71
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:23:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:24:13-27:29
+receiver#com.jarvis.firststeps.TaskReminderReceiver
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:29:9-106
+	android:enabled
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:29:56-78
+	android:exported
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:29:79-103
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:29:19-55
+receiver#com.jarvis.firststeps.TaskReminderBootReceiver
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:30:9-35:20
+	android:enabled
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:30:60-82
+	android:exported
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:30:83-107
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:30:19-59
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:31:13-34:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:32:17-79
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:32:25-76
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:33:17-84
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:33:25-81
+service#com.jarvis.firststeps.FocusBlockerService
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:36:9-46:19
+	android:exported
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:39:13-36
+	android:permission
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:38:13-79
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:37:13-48
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:40:13-42:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:41:17-92
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:41:25-89
+meta-data#android.accessibilityservice
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:43:13-45:71
+	android:resource
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:45:17-68
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:44:17-60
+service#com.jarvis.firststeps.service.AssistantForegroundService
+ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:47:9-50:58
+	android:exported
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:49:13-37
+	android:foregroundServiceType
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:50:13-55
+	android:name
+		ADDED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml:48:13-63
+uses-sdk
+INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml
+INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\db5aef2a71de2929da029031392c651f\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\db5aef2a71de2929da029031392c651f\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\dc68e7a512dbc723a0fb019f9b58e156\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\dc68e7a512dbc723a0fb019f9b58e156\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\69bdc910b269091eeb6c4e066b30bf9a\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\69bdc910b269091eeb6c4e066b30bf9a\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\b9708ec75ed71f897aaf19719384a581\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\b9708ec75ed71f897aaf19719384a581\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\d7825c08661d56aa36bf8ac80e996885\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\d7825c08661d56aa36bf8ac80e996885\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c72d2ab8569f6ecc04922372977735b5\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c72d2ab8569f6ecc04922372977735b5\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1ce693344849eff0d2d4562c750f1f1f\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1ce693344849eff0d2d4562c750f1f1f\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\eba6d977b9e034a9410f9098949e8ea8\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\eba6d977b9e034a9410f9098949e8ea8\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\2bc29bd48337dd4574dd63b2cbec2515\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\2bc29bd48337dd4574dd63b2cbec2515\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\d6253f6467b8227db32b3d2cefcc83fd\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\d6253f6467b8227db32b3d2cefcc83fd\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\7fb9dc72c78754a6703990752faa1828\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\7fb9dc72c78754a6703990752faa1828\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\15be61e2a43d818c99158d6e188890c0\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\15be61e2a43d818c99158d6e188890c0\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\9e35f2f317fb4b8a22cf992795f99a45\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\9e35f2f317fb4b8a22cf992795f99a45\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\81ac12d10ff323b0935b57cf41d3922f\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\81ac12d10ff323b0935b57cf41d3922f\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4dceb55efc5227252b385889d5e07498\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4dceb55efc5227252b385889d5e07498\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\7cc82e16bfc072d544bb5f13c4fa108c\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\7cc82e16bfc072d544bb5f13c4fa108c\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\9ee69d13f824c8145f751c877780ded1\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\9ee69d13f824c8145f751c877780ded1\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\0b303aaf4ceef84946c2c40ab5f06865\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\0b303aaf4ceef84946c2c40ab5f06865\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.10.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4ba3577d34b5d9f0ff86e96f2e8e7cc9\transformed\activity-1.10.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4ba3577d34b5d9f0ff86e96f2e8e7cc9\transformed\activity-1.10.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\e03fc51e03146da2a5fa3b183a1ccfe8\transformed\activity-ktx-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\e03fc51e03146da2a5fa3b183a1ccfe8\transformed\activity-ktx-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\ef6931cdd13e72eea1508e57c1c1256d\transformed\activity-compose-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\ef6931cdd13e72eea1508e57c1c1256d\transformed\activity-compose-1.10.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c6425231d05ee576e1e0bbb5c87e5aae\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c6425231d05ee576e1e0bbb5c87e5aae\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\d9585b3afaa9ed371272a67ca6fe7ec4\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\d9585b3afaa9ed371272a67ca6fe7ec4\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\51024fbcbadb354e4650fecea007ec25\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\51024fbcbadb354e4650fecea007ec25\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\fdb25291ce38f657b471dcb03dc81bb6\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\fdb25291ce38f657b471dcb03dc81bb6\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\0e0ed684d0dea8a2a96441c8bdc5202a\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\0e0ed684d0dea8a2a96441c8bdc5202a\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\5b17579c61d7419a98100321c89d5cdd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\5b17579c61d7419a98100321c89d5cdd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\6eabb36e0b0f0000309b1a2e7a77e693\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\6eabb36e0b0f0000309b1a2e7a77e693\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\ebf8920b863ca5466cdc7a30acb6ae22\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\ebf8920b863ca5466cdc7a30acb6ae22\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\36f68887d62852e731c4e679666e1a53\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\36f68887d62852e731c4e679666e1a53\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\ab10348a1439de7dc72bd1f58781ffc4\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\ab10348a1439de7dc72bd1f58781ffc4\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\f9ec4e4b6c9063f0f20ffb93223a148a\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\f9ec4e4b6c9063f0f20ffb93223a148a\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8aa3862af985357d98b27907d3edbf02\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8aa3862af985357d98b27907d3edbf02\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\2ec76704d56ae3ae236075acdb34028c\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\2ec76704d56ae3ae236075acdb34028c\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8eb97622d2efbacd8802ffda82a7b9a2\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8eb97622d2efbacd8802ffda82a7b9a2\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\30b346f20545a876e773b55652151612\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\30b346f20545a876e773b55652151612\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\0f21d64cc257b84eefe28c21c56bead4\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\0f21d64cc257b84eefe28c21c56bead4\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c7a3f7b92cdbf5d507499d984fbf363a\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c7a3f7b92cdbf5d507499d984fbf363a\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c0d64a0272b48230a00e5ba54f9a262a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c0d64a0272b48230a00e5ba54f9a262a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\a6a5114e6e8d92d8f2a801f65f6173fc\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\a6a5114e6e8d92d8f2a801f65f6173fc\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8e1d7977e65690b30a7ccfe77b951b04\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\8e1d7977e65690b30a7ccfe77b951b04\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\bc5bfd6c8c09ee82774ac3672488d94d\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\bc5bfd6c8c09ee82774ac3672488d94d\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\077006606373d03a251373ed92708b71\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\077006606373d03a251373ed92708b71\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\3b649f54ab6e31a0bd7e70608d69e356\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\3b649f54ab6e31a0bd7e70608d69e356\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\app\JARVIS_FIRST_STEPS\app\src\main\AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4dceb55efc5227252b385889d5e07498\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4dceb55efc5227252b385889d5e07498\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] C:\Users\tanya\.gradle\caches\9.6.0\transforms\4dceb55efc5227252b385889d5e07498\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\5b17579c61d7419a98100321c89d5cdd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\5b17579c61d7419a98100321c89d5cdd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c0d64a0272b48230a00e5ba54f9a262a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tanya\.gradle\caches\9.6.0\transforms\c0d64a0272b48230a00e5ba54f9a262a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\197af0603ccbe69bfad00e4fdcb62957\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.jarvis.firststeps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.jarvis.firststeps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\63fa75f3ab0e6e8d3a7bac1a2b78325f\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\5b17579c61d7419a98100321c89d5cdd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\5b17579c61d7419a98100321c89d5cdd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\tanya\.gradle\caches\9.6.0\transforms\5b17579c61d7419a98100321c89d5cdd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\tanya\.gradle\caches\9.6.0\transforms\1d8cf0f9f07a2b02aef7abbea178d04d\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+color jarvis_icon_background
+drawable ic_jarvis_notification
+drawable jarvis_icon_foreground
+drawable jarvis_logo
+mipmap ic_launcher
+mipmap ic_launcher_round
+string focus_accessibility_description
+xml focus_accessibility_service

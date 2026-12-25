@@ -1,0 +1,3 @@
+<resources>
+    <string name="focus_accessibility_description">Redirects selected apps to Home while your manually enabled JARVIS Focus Mode is active. It does not read screen content.</string>
+</resources>
